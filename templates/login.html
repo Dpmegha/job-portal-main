@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOGIN</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: url('https://envato-shoebox-0.imgix.net/e860/96c9-7293-4f8f-b090-4c010a0b99f1/ABC01264.jpg?auto=compress%2Cformat&mark=https%3A%2F%2Felements-assets.envato.com%2Fstatic%2Fwatermark2.png&w=1000&fit=max&markalign=center%2Cmiddle&markalpha=18&s=ff8d1a07f2fd8ad411fac41e196ea1dc'); /* Replace 'https://example.com/background-image.jpg' with the URL of your desired background image */
+      background-size: cover; /* Cover the entire viewport */
+      background-repeat: no-repeat; /* Prevent the background image from repeating */
+      background-position: center; /* Center the background image */
+      padding-top: 120px; /* Adjust padding-top to accommodate the fixed navbar */
+    }
+    .navbar {
+      height: 80px; /* Increase navbar height */
+      background-color:  #3147b2; /* Change the background color to blue */
+    }
+
+    .navbar-brand {
+      font-size: 1.5rem; /* Increase font size for the brand */
+      margin-right: 30px; /* Add some margin for spacing */
+      color: #c7d1ff; /* Set text color to white */
+      font-weight: bold;
+    }
+
+    .jumbotron {
+      background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white background */
+      border-radius: 15px; /* Rounded corners */
+      padding: 30px; /* Padding inside the jumbotron */
+    }
+
+    .jumbotron h4 {
+      background-color: #3147b2; /* Background color for the heading */
+      color: white; /* Text color for the heading */
+      padding: 10px; /* Padding inside the heading */
+      border-radius: 10px; /* Rounded corners for the heading */
+      margin-bottom: 20px; /* Margin below the heading */
+    }
+
+    .form-group {
+      margin-bottom: 20px; /* Spacing between form groups */
+    }
+
+    label {
+      color: #3147b2; /* Set label color */
+    }
+
+    .btn-primary {
+      background-color: #3147b2; /* Change button background color */
+      border-color: #3147b2; /* Change button border color */
+    }
+    .btn-success {
+      color: #fff;
+      background-color: #3147b2;
+      border-color: #3147b2;
+    }
+
+    .btn-primary:hover {
+      background-color:#28408e; /* Darker background color on hover */
+      border-color: #28408e; /* Darker border color on hover */
+    }
+
+    .btn-primary:focus {
+      box-shadow: 0 0 0 0.2rem rgba(23, 162, 184, 0.5); /* Add focus outline */
+  }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+  <a class="navbar-brand">S.R.K</a>
+  <a class="navbar-brand" href="/">HOME</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="/about">About</a>
+      </li>
+      <!-- Dropdown -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+         Authentication
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+          <a class="dropdown-item" href="/signup">Signup</a>
+          <a class="dropdown-item" href="/login">Login</a>
+          <a class="dropdown-item" href="logout">Logout</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+      <div class="col-md-6">
+          <div class="jumbotron">
+              <h4 class="text-center mb-4">LOGIN</h4>
+              <form method="POST" action="/login">
+                  <div class="form-group">
+                      <label for="email">Email address</label>
+                      <input type="email" class="form-control" id="email" name="email" aria-describedby="emailHelp" required>
+                      <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+                  </div>
+                  <div class="form-group">
+                      <label for="password">Password</label>
+                      <input type="password" class="form-control" id="password" name="password" required>
+                  </div>
+                  <button type="submit" class="btn btn-success btn-block">Login</button>
+              </form>
+          </div>
+      </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS and jQuery -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
